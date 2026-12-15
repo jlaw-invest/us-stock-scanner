@@ -1,6 +1,6 @@
 {
     "cash": 835.04,
-    "total_equity": 9718.83,
+    "total_equity": NaN,
     "positions": [
         {
             "ticker": "AAPL",
@@ -9,9 +9,9 @@
             "stop": 315.57,
             "target_3r": 391.49,
             "buy_date": "2026-11-04 08:27",
-            "current_price": 354.07,
-            "unrealized_pnl": 97.6,
-            "unrealized_pnl_percent": 5.83
+            "current_price": NaN,
+            "unrealized_pnl": NaN,
+            "unrealized_pnl_percent": NaN
         },
         {
             "ticker": "CVCO",
@@ -20,9 +20,9 @@
             "stop": 611.66,
             "target_3r": 843.45,
             "buy_date": "2026-11-09 19:39",
-            "current_price": 687.41,
-            "unrealized_pnl": 35.61,
-            "unrealized_pnl_percent": 2.66
+            "current_price": NaN,
+            "unrealized_pnl": NaN,
+            "unrealized_pnl_percent": NaN
         },
         {
             "ticker": "DGX",
@@ -31,9 +31,9 @@
             "stop": 249.0,
             "target_3r": 288.01,
             "buy_date": "2026-11-19 15:59",
-            "current_price": 265.7,
-            "unrealized_pnl": 39.9,
-            "unrealized_pnl_percent": 2.19
+            "current_price": NaN,
+            "unrealized_pnl": NaN,
+            "unrealized_pnl_percent": NaN
         },
         {
             "ticker": "LH",
@@ -42,9 +42,9 @@
             "stop": 356.41,
             "target_3r": 420.8,
             "buy_date": "2026-11-23 20:59",
-            "current_price": 376.36,
-            "unrealized_pnl": 19.25,
-            "unrealized_pnl_percent": 1.03
+            "current_price": NaN,
+            "unrealized_pnl": NaN,
+            "unrealized_pnl_percent": NaN
         },
         {
             "ticker": "BRZE",
@@ -53,9 +53,9 @@
             "stop": 44.07,
             "target_3r": 53.35,
             "buy_date": "2026-11-24 21:01",
-            "current_price": 46.44,
-            "unrealized_pnl": 2.36,
-            "unrealized_pnl_percent": 0.12
+            "current_price": NaN,
+            "unrealized_pnl": NaN,
+            "unrealized_pnl_percent": NaN
         }
     ],
     "history": [
